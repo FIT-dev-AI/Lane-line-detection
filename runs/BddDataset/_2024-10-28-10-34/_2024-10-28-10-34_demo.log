@@ -1,0 +1,6 @@
+2024-10-28 10:34:20,842 Using torch 1.13.1+cpu CPU
+2024-10-28 10:34:20,842 
+2024-10-28 10:34:21,033 Loaded checkpoint from weights/epoch-18.pth
+2024-10-28 10:34:55,260 Using torch 1.13.1+cpu CPU
+2024-10-28 10:34:55,260 
+2024-10-28 10:34:55,447 Loaded checkpoint from weights/epoch-18.pth

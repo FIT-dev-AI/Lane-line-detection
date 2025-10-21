@@ -1,0 +1,15 @@
+scipy
+tqdm
+yacs
+Cython
+matplotlib
+numpy
+opencv-python
+Pillow
+PyYAML
+scipy
+tensorboardX
+seaborn
+prefetch_generator
+imageio
+scikit-learn
